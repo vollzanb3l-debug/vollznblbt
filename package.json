@@ -1,15 +1,29 @@
 {
-  "name": "whatsapp-bot-proyek",
+  "name": "vollzanbel-bot",
   "version": "1.0.0",
-  "description": "WhatsApp Bot sederhana untuk tugas proyek",
+  "description": "Bot WhatsApp Vollzanbel untuk grup dan pribadi (Termux Android & PC Ready)",
   "main": "index.js",
+  "type": "module",
   "scripts": {
     "start": "node index.js"
   },
+  "keywords": [
+    "whatsapp",
+    "bot",
+    "baileys",
+    "termux",
+    "android"
+  ],
+  "author": "Vollzanbel",
+  "license": "ISC",
   "dependencies": {
-    "@whiskeysockets/baileys": "^7.0.0-rc14",
-    "pino": "^10.4.0",
-    "qrcode-terminal": "^0.12.0",
-    "sharp": "^0.35.5"
+    "@techstark/opencv-js": "^5.0.0-release.1",
+    "@whiskeysockets/baileys": "6.7.24",
+    "pdf-lib": "^1.17.1",
+    "pino": "9.6.0",
+    "qrcode-terminal": "0.12.0"
+  },
+  "overrides": {
+    "libsignal": "6.0.0"
   }
 }

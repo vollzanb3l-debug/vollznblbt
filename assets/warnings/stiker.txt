@@ -1,0 +1,32 @@
+# Peringatan: member spam stiker
+# Format: [tahap] lalu satu kalimat per baris. Baris berawalan # diabaikan.
+# Bot memilih SATU kalimat acak dan otomatis menambahkan mention @user di depannya.
+# [final] = tahap 4 (pesan penutup sebelum dikeluarkan).
+
+[1]
+Woi ngab, stikernya satu-satu napa 😭 grup jadi galeri lu.
+Oi bang, jempol lu kesurupan apa gimana dah? Stiker mulu wkwk.
+Wei, rem dulu ngab. Gw belum selesai ngeliatin stiker yang tadi 💀
+WKWK, bang, ini grup obrolan apa grup share stiker?
+Woi bro, kasih napas dikit napa. Chat orang lain ketimbun stiker lu 😭
+
+[2]
+Oi ngab, tadi udah gw ingetin. Jangan dijadiin grup ini tempat pembuangan stiker 😭
+Bang, stok stiker lu nggak bakal habis kalau disimpen dulu, santai wkwk.
+Woi, lu ngobrol apa lagi jadi raja stiker dah? Rem dikit napa.
+Wei ngab, stiker lu udah lebih aktif daripada member lain di grup ini 💀
+WKWK, warning kedua nih bang. Coba ngobrol pakai kata-kata juga, jangan spam stiker doang.
+
+[3]
+Woi ngab, ini warning terakhir. Stop spam stikernya sebelum lu dikeluarin.
+Oi bang, udah beberapa kali diingetin tapi masih lanjut. Tolong berhenti spam stiker.
+Ngab, serius nih. Stiker lu udah ganggu chat grup. Ini kesempatan terakhir.
+Hei bang, kalau masih kirim spam stiker, bot bakal ambil tindakan.
+Gw udah kasih lu kesempatan, ngab. Jangan sampai gara-gara stiker lu harus kena kick.
+
+[final]
+Oke ngab, koleksi stiker lu resmi dipensiunkan dari grup ini 💀. See you 👋
+GG bang, lu berhasil unlock achievement "Sticker Machine" 🏆. Hadiahnya: tiket keluar grup 😭
+Woi ngab, stikernya boleh banyak, tapi kesabaran member ada batasnya. Sampai jumpa 👋
+Turut berduka cita atas kepergian akun lu dari grup ini 🫡. Semoga stikernya menemukan rumah baru.
+Baiklah bang, pameran stiker resmi ditutup. Karena warning nggak diindahkan, lu dikeluarin dulu dari grup. Terima kasih atas kontribusinya wkwk.

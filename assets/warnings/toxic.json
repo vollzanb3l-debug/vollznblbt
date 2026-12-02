@@ -1,0 +1,32 @@
+{
+  "1": [
+    "Woi {user}, santai dong! Jaga ketikan lu di grup ini ya. Peringatan {n}/{max}.",
+    "Eits {user}, toxic amat lu hari ini. Inget aturan grup ya, peringatan {n}/{max}.",
+    "Heh {user}, mulut/jari lu dikondisikan dikit napa! Peringatan {n}/{max} nih."
+  ],
+  "2": [
+    "Woi {user}, udah dibilangin masih aja toxic! Ini peringatan {n}/{max}, jangan nantang deh.",
+    "Makin jadi aja lu {user}, jangan toxic mulu di sini! Peringatan {n}/{max}!",
+    "Lu dengerin ga sih {user}? Sekali lagi toxic gw kick beneran lu! Peringatan {n}/{max}."
+  ],
+  "3": [
+    "Woi {user}, ini peringatan terakhir ({n}/{max})! Masih mau toxic di grup ini?",
+    "Awas lu ya {user}, udah {n}/{max} nih. Satu kata kasar lagi langsung melayang lu!",
+    "Terakhir ya {user}! Sabar gw udah di ujung tanduk. Peringatan {n}/{max}!"
+  ],
+  "final": [
+    "Woi {user}, lu udah kelewatan toxic-nya! Lu bakal gw kick dalam {jeda} detik. Selamat tinggal!",
+    "Kesempatan lu udah abis {user}. Dalam {jeda} detik lu resmi di-kick karena toxic parah!",
+    "Udah ga ada ampun buat {user}! Siap-siap melayang dari grup dalam {jeda} detik ya!"
+  ],
+  "notadmin": [
+    "⚠️ Woi {user} toxic mulu udah lewat batas ({n} teguran), tapi bot bukan admin nih! Tolong admin tindak orang ini!",
+    "Admin tolong kick si {user}! Dia toxic terus udah {n} kali, gw ga ada wewenang kick nih.",
+    "Admin, tolong tindak si {user}! Dia toxic mulu udah lewat batas ({n} teguran), gw belum dikasih admin nih."
+  ],
+  "kicked": [
+    "Selamat jalan {user}, aturan grup itu wajib ditaati bukan dilanggar!",
+    "Bhay {user}, semoga di grup lain lu bisa lebih sopan ya!",
+    "Telah dikeluarkan: {user}. Grup ini anti toxic!"
+  ]
+}

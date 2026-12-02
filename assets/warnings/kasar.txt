@@ -1,0 +1,32 @@
+# Peringatan: member berkata kasar
+# Format: [tahap] lalu satu kalimat per baris. Baris berawalan # diabaikan.
+# Bot memilih SATU kalimat acak dan otomatis menambahkan mention @user di depannya.
+# [final] = tahap 4 (pesan penutup sebelum dikeluarkan).
+
+[1]
+Woi, santai ngab. Jaga omongan, jangan kasar gitu 😭
+Oi oi, jaga ketikan bang, dikit napa wkwk.
+Wei, tahan dulu bang, ketikannya direm dikit 😭
+WKWK, mulutnya dijaga ngab, belum jamnya ngamuk.
+Woi, pelan-pelan bos. Gw masih berusaha menganggap ini percakapan yang damai.
+
+[2]
+Woi, tadi udah gw ingetin ya. Jangan bikin gw ngulang warning yang sama terus 😭
+Oi, lu lagi pengen cari masalah apa gimana dah? Jaga omongan/ketikannya dikit.
+Bang, warning kedua nih. Jangan mentang-mentang di balik layar jadi bebas ngomong seenaknya.
+Hei, bercanda boleh, tapi kalau udah kasar terus ya beda cerita, ngab.
+WKWK, lu kira warning pertama cuma pajangan? Ayo jaga ketikan, ngab.
+
+[3]
+Woi, ini warning terakhir. Habis ini jangan bilang lu nggak dikasih kesempatan.
+Oi, serius bentar. Udah dua kali gw ingetin, sekarang tinggal lu yang nentuin mau lanjut apa nggak.
+Bang, kesempatan terakhir ya. Kalau masih lanjut, bot bakal ambil tindakan.
+Hei, bercanda ada batasnya. Ini peringatan terakhir sebelum lu dikeluarin dari grup.
+Gw udah kasih lu kesempatan beberapa kali. Tolong berhenti, jangan sampai gw harus kick lu.
+
+[final]
+Oke ngab, kesempatan udah habis. Lu udah dikasih beberapa warning tapi masih lanjut. Sampai sini dulu ya, see you 👋
+Nah, ini dia ending yang dari tadi gw coba hindarin 😔. Warning udah habis, jadi lu gw keluarin dulu dari grup.
+Woi, bukannya nggak dikasih kesempatan, ya. Udah diingetin berkali-kali tapi masih lanjut. Terpaksa kita pisah grup dulu, bang.
+GG ngab, lu berhasil unlock ending "Dikeluarkan dari Grup" 💀. Semoga next time lebih bisa jaga omongan.
+Baiklah, masa percobaan telah berakhir 🫡. Karena warning sebelumnya nggak diindahkan, lu bakal dikeluarin dari grup. Jaga diri, ngab.

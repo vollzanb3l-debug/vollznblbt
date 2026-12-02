@@ -1,0 +1,32 @@
+{
+  "1": [
+    "Woi {user}, dilarang sebar link sembarangan di sini ya! Peringatan {n}/{max}.",
+    "Eits {user}, jangan promosi/kirim link sembarangan napa! Peringatan {n}/{max}.",
+    "Heh {user}, baca aturan grup deh, dilarang share link! Peringatan {n}/{max} nih."
+  ],
+  "2": [
+    "Woi {user}, dibilangin jangan kirim link masih aja ngeyel! Ini peringatan {n}/{max}.",
+    "Niat nyepam link ya {user}? Jangan cari masalah di grup ini! Peringatan {n}/{max}!",
+    "Hapus atau lu gw tendang {user}! Dilarang sebar link, peringatan {n}/{max}!"
+  ],
+  "3": [
+    "Woi {user}, peringatan terakhir ({n}/{max})! Sekali lagi kirim link langsung gw kick!",
+    "Awas lu ya {user}, link berikutnya bakal jadi tiket keluar grup buat lu! Peringatan {n}/{max}!",
+    "Tinggal selangkah lagi menuju pintu keluar nih {user}! Jangan kirim link lagi ({n}/{max})!"
+  ],
+  "final": [
+    "Udah ga ada toleransi buat tukang sebar link {user}! Lu bakal di-kick dalam {jeda} detik!",
+    "Woi {user}, nekat sebar link terlarang terus. Siap-siap ditendang dalam {jeda} detik!",
+    "Bhay tukang link {user}! Hitung mundur {jeda} detik sebelum lu melayang keluar!"
+  ],
+  "notadmin": [
+    "⚠️ Woi {user} sebar link terlarang ({n} teguran)! Bot bukan admin, tolong admin kick dia!",
+    "Tolong admin buang {user} keluar grup! Dia kirim link terlarang berkali-kali tapi gw bukan admin.",
+    "Admin tolong ambil tindakan ke {user}! Sebar link mulu tapi bot ga punya akses kick."
+  ],
+  "kicked": [
+    "Bhay {user}, jangan coba-coba sebar link ga jelas lagi ya!",
+    "{user} berhasil di-kick karena melanggar aturan anti-link grup!",
+    "Pembersihan sukses: {user} dikeluarkan dari grup karena share link terlarang."
+  ]
+}

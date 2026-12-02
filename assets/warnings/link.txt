@@ -1,0 +1,32 @@
+# Peringatan: member spam link
+# Format: [tahap] lalu satu kalimat per baris. Baris berawalan # diabaikan.
+# Bot memilih SATU kalimat acak dan otomatis menambahkan mention @user di depannya.
+# [final] = tahap 4 (pesan penutup sebelum dikeluarkan).
+
+[1]
+Woi ngab, link-nya jangan spam gitu dong 😭
+Oi oi, pelan-pelan bang, ini bukan grup tempat promosi link wkwk.
+Wei bang, jangan spam link mulu 😭
+WKWK, ngab mau share link apa mau bikin promosi judol di sini?
+Woi, satu-satu napa bang, spam link mulu lu dari tadi
+
+[2]
+Oi ngab, tadi udah gw ingetin ya. Jangan spam link terus
+Woi, lu lagi promosi apa gimana dah? Link-nya jangan spam semua ke sini 😭
+Bang, warning kedua nih. Kalau mau share link, secukupnya aja, jangan dispam.
+Wei, grup ini bukan tempat numpuk link, ngab. Tolong dikondisikan dikit.
+WKWK, lu kira makin banyak link makin menarik? Rem dulu bang, udah kena warning kedua.
+
+[3]
+Woi, ini warning terakhir. Stop spam link sekarang sebelum lu dikeluarin.
+Oi bang, udah dua kali diingetin tapi masih lanjut. Jangan sampai harus gw kick lu gara-gara link.
+Ngab, serius nih. Berhenti spam link-nya, kesempatan terakhir ini!
+Hei, ini bukan tempat buat banjir link. Kalau masih lanjut, bot bakal ambil tindakan.
+Bang, gw udah kasih lu kesempatan. Jangan spam link lagi, ini peringatan terakhir.
+
+[final]
+Oke ngab, link lu udah sampai tujuan terakhir: pintu keluar grup 💀. See you 👋
+GG bang, lu berhasil unlock achievement "Link Spammer" 🏆. Hadiahnya? Kick dari grup 😭
+Nah, stok warning udah habis, ngab. Link boleh banyak, tapi kesempatan lu udah nggak ada. Sampai jumpa 👋
+Woi bang, kayaknya lu lebih cocok jadi penyedia link daripada member grup ini 😔. Terpaksa kita pisah dulu.
+Baiklah ngab, sesi bagi-bagi link resmi ditutup, gw kick yak 🫡.

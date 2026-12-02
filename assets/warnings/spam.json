@@ -1,0 +1,32 @@
+{
+  "1": [
+    "Woi {user}, jangan nyepam dong! Notif grup jadi jebol nih. Peringatan {n}/{max}.",
+    "Heh {user}, jarinya direm dikit! Jangan spam chat/stiker beruntun gini. Peringatan {n}/{max}.",
+    "Santai dikit napa {user}, ga usah kirim bertubi-tubi gitu! Peringatan {n}/{max} ya."
+  ],
+  "2": [
+    "Woi {user}, dibilangin jangan spam masih aja nekat! Ini peringatan {n}/{max} ya.",
+    "Bisa diem bentar ga {user}? Grup jadi rusuh gara-gara spam lu nih. Peringatan {n}/{max}!",
+    "Lu niat ngobrol apa mau bikin bot jebol sih {user}? Peringatan {n}/{max}!"
+  ],
+  "3": [
+    "Woi {user}, sekali lagi lu nyepam langsung gw kick dari grup! Peringatan {n}/{max}!",
+    "Peringatan terakhir nih {user} ({n}/{max})! Berhenti nyepam sekarang juga atau out!",
+    "Udah batas maksimal toleransi spam buat lu {user}! Peringatan {n}/{max}!"
+  ],
+  "final": [
+    "Batas sabar abis {user}. Lu resmi di-kick dalam {jeda} detik karena spam beruntun!",
+    "Woi {user}, udah dikasih tahu berkali-kali masih spam. Lu bakal di-kick dalam {jeda} detik!",
+    "Grup bukan tempat sampah spam {user}! Bye bye, tunggu {jeda} detik sebelum lu ditendang!"
+  ],
+  "notadmin": [
+    "⚠️ Woi {user} nyepam ga berhenti ({n} teguran)! Bot bukan admin, tolong admin kick orang ini!",
+    "Admin tolong beresin {user}! Notif spam-nya parah banget tapi gw belum jadi admin nih.",
+    "Halo para admin, tolong bersihin spammer {user} ini dong! Gw ga ada izin kick."
+  ],
+  "kicked": [
+    "Spammer {user} resmi ditendang keluar grup! Damai kembali suasana.",
+    "Bhay {user}, silakan nyepam di tempat lain ya!",
+    "{user} berhasil dikeluarkan karena tidak bisa berhenti spam."
+  ]
+}

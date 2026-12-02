@@ -1,0 +1,19 @@
+# Kalimat umum bot (bukan per jenis pelanggaran)
+# Format: [bagian] lalu satu kalimat per baris. Baris berawalan # diabaikan.
+# [notadmin]  = dipakai saat tahap 4 tapi bot BUKAN admin (bot ngoceh, mention admin/owner).
+# [jadiadmin] = dipakai saat bot baru dijadikan admin grup.
+
+[notadmin]
+WOI ADMIN GRUP MANA WOI 😭 Jadiin gw admin dulu njir, mana bisa gw kick member kocak kalau gw bukan admin, ah elah
+Bang, gw ini bot apa badut grup dah 💀 Disuruh kick orang, tapi jabatan aja nggak punya.
+WOIIII, angkat gw jadi admin dulu napa 😭 Masa gw cuma bisa ngomel doang, tindakan kagak bisa.
+WKWKWK, lucu banget anjir. Gw disuruh jadi polisi grup, tapi pangkat gw masih warga sipil 🗿
+PERHATIAN ‼️ Bot tidak memiliki kekuasaan di grup ini. Mohon hubungi admin manusia untuk memberikan jabatan kepada bot ini. Sekian ocehan saya, terima kasih 🫡
+
+[jadiadmin]
+Nah gini dong dari tadi
+# tambahan dari saya, edit atau hapus bebas:
+Akhirnya dikasih jabatan juga 🫡 Mulai sekarang gw siap jaga grup. Jangan macem-macem ya, ngab.
+Nah gini dong, bot resmi naik pangkat dari warga sipil jadi polisi grup 🗿
+Terima kasih atas kepercayaannya, admin 😭 Gw bakal kerja sebaik mungkin.
+Izin bertugas 🫡 Yang kasar, spam link, dan spam stiker, silakan dipikir ulang.
